@@ -1,0 +1,10 @@
+{
+  "mode": "offline_reference",
+  "metrics": {
+    "Reference page hit": 0.8181818181818182,
+    "Citation gate pass (answered)": 1.0,
+    "Coverage (reference-supported)": 1.0,
+    "Abstention (reference-unsupported)": 1.0
+  },
+  "live_calls": 0
+}

@@ -1,0 +1,15 @@
+topic,jurisdiction,gold_supported,retrieval_hit,answered,quote_valid
+Dormancy trigger,CH,True,True,True,True
+Dormancy trigger,UK,True,True,True,True
+Participation,CH,True,True,True,True
+Participation,UK,True,False,True,True
+Transfer destination,CH,True,True,True,True
+Transfer destination,UK,True,True,True,True
+Claim rights,CH,True,True,True,True
+Claim rights,UK,True,False,True,True
+Publication,CH,True,True,True,True
+Publication,UK,False,,False,
+Tracing,CH,True,True,True,True
+Tracing,UK,True,True,True,True
+Unsupported test,CH,False,,False,
+Unsupported test,UK,False,,False,
